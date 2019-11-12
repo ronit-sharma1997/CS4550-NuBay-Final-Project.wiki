@@ -13,5 +13,7 @@ Searching "Northeastern university" in the search box followed by clicking the r
 ## Details Results
 The detail results page can be accessed by simply clicking on any of the items that populate from searching a keyword. The details page shows an enlarged title of the posting name, followed by a picture of the item, category of the item, condition of the item, location of where the item is being shipped from, price of the item, and the seller of the item and his/her rating. The details page also provides a link to the item on the ebay website, providing the user with the option to view the item in even more detail! This detail page is quite significant as it provides the user with pertinent information when it comes to shopping for an item. It's quite valuable to understand the item's worth and condition and location is also a key factor to consider when buying an item. All in all, the developers of NuBay feel like this prototype only guarantees its potential as a project and are excited by what they can accomplish by the next checkpoint.
 
+## Heroku Link
+https://cs4550-f19-nubay-react-client.herokuapp.com/
 
  
